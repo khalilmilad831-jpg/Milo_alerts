@@ -76,4 +76,4 @@ if signal and 0 < abs(c - sl) <= 12:
     send(f"{icon} {signal} دهب 5m\nدخول: {c:.2f}\nSL: {sl:.2f}\nTP: {tp:.2f}\nADX: {adx:.1f}")
 else:
     print("ما في إشارة هلّق")
-send("test")
+
