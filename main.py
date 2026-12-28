@@ -56,7 +56,7 @@ print(f"price={c:.2f} adx={adx:.1f} up={up_trend} dn={dn_trend}")
 
 signal = sl = tp = None
 if session and adx > 20 and up_trend:
-    for j in range(len(m5)-2, len(m5)-32, -1):
+    for j in range(len(m5)-3, len(m5)-4, -1):
         if m5[j][4] < m5[j][1] and m5[j+1][4] > m5[j][2]:
             if l <= m5[j][2] and c > m5[j][2]:
                 signal, sl = "BUY", m5[j][3] - atr * 0.2
@@ -64,7 +64,7 @@ if session and adx > 20 and up_trend:
             break
 
 if session and adx > 20 and dn_trend:
-    for j in range(len(m5)-2, len(m5)-32, -1):
+       for j in range(len(m5)-3, len(m5)-4, -1): 
         if m5[j][4] > m5[j][1] and m5[j+1][4] < m5[j][3]:
             if h >= m5[j][3] and c < m5[j][3]:
                 signal, sl = "SELL", m5[j][2] + atr * 0.2
